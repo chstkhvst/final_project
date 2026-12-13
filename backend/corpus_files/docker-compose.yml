@@ -1,6 +1,3 @@
-# Qdrant для занятия 6. Запуск:  docker compose up -d
-# Веб-интерфейс: http://localhost:6333/dashboard
-# Остановить:    docker compose down   (данные останутся в volume qdrant_storage)
 services:
   qdrant:
     image: qdrant/qdrant:v1.18.3
@@ -9,6 +6,35 @@ services:
       - "6333:6333"
     volumes:
       - qdrant_storage:/qdrant/storage
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/localhost/6333 || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  promteh-app:
+    # Контекст сборки — корень проекта (на две папки выше corpus_files)
+    build:
+      context: ../..  
+      dockerfile: backend/Dockerfile        
+    container_name: promteh_assistant
+    ports:
+      - "8501:8501"
+    env_file:
+      - ../../.env     # .env лежит в корне проекта (на две папки выше)
+    environment:
+      - QDRANT_URL=http://qdrant:6333
+    volumes:
+      # Связываем папку outbox в корне проекта с папкой внутри контейнера.
+      # Так сменные листы будут появляться на вашем ПК в папке final_project/outbox
+      - ../../outbox:/app/outbox
+      # То же самое для папки data (там лежит index_manifest.json)
+      - ../../data:/app/data
+    depends_on:
+      qdrant:
+        condition: service_healthy
+    restart: unless-stopped
 
 volumes:
   qdrant_storage:
