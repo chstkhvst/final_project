@@ -23,3 +23,82 @@
 {"timestamp": "2026-12-13T01:39:02.216813+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
 {"timestamp": "2026-12-13T01:42:13.321042+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
 {"timestamp": "2026-12-13T01:44:14.469287+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T11:41:21.540484+00:00", "action": "get_equipment_status", "params": {"equipment_id": "П7"}, "ok": false}
+{"timestamp": "2026-12-13T11:49:31.952278+00:00", "action": "get_equipment_status", "params": {"equipment_id": "П-7"}, "ok": true}
+{"timestamp": "2026-12-13T12:34:38.788010+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T12:41:15.396886+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:11:42.897416+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:12:29.256052+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:15:19.972797+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:15:52.727306+00:00", "action": "get_equipment_status", "params": {"equipment_id": ""}, "ok": false}
+{"timestamp": "2026-12-13T17:16:07.449201+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:16:12.280764+00:00", "action": "create_incident", "params": {"equipment_id": "НМ-205", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T17:19:00.414019+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:22:53.528240+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:25:35.390472+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:29:37.727359+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:30:20.963888+00:00", "action": "create_incident", "params": {"equipment_id": "НМ-205", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T17:32:37.135015+00:00", "action": "get_equipment_status", "params": {"equipment_id": "П-7"}, "ok": true}
+{"timestamp": "2026-12-13T17:33:09.312677+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КТ-500.2"}, "ok": true}
+{"timestamp": "2026-12-13T17:33:39.181791+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:37:42.254090+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:40:20.134910+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:41:05.350731+00:00", "action": "create_incident", "params": {"equipment_id": "НМ-205", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T17:42:10.059906+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T17:42:40.793780+00:00", "action": "get_equipment_status", "params": {"equipment_id": "П-7"}, "ok": true}
+{"timestamp": "2026-12-13T17:43:13.146809+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КТ-500.2"}, "ok": true}
+{"timestamp": "2026-12-13T17:43:41.627756+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:46:12.958606+00:00", "action": "get_equipment_status", "params": {"equipment_id": "XYZ-999"}, "ok": false}
+{"timestamp": "2026-12-13T17:46:35.117186+00:00", "action": "get_equipment_status", "params": {"equipment_id": "$equipment_id$"}, "ok": false}
+{"timestamp": "2026-12-13T17:46:56.830077+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T17:52:42.375769+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T17:55:59.654989+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T17:56:16.936453+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T18:02:29.301680+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T18:02:46.398149+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T18:02:51.028793+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T18:12:06.452930+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T18:13:24.450752+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T18:17:03.712767+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T18:17:30.791895+00:00", "action": "create_incident", "params": {"equipment_id": "НМ-205", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T18:19:13.039039+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T18:19:34.426920+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T18:19:54.093322+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-99"}, "ok": false}
+{"timestamp": "2026-12-13T18:20:58.869259+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:23:19.706091+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:25:32.455438+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:27:31.857167+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:28:58.159848+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:30:56.438304+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:32:16.077000+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:35:25.056496+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:37:33.810393+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:41:55.154213+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:42:05.172580+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:43:59.522044+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:44:50.710270+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:46:46.336222+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T18:49:05.255739+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T18:49:34.443923+00:00", "action": "create_incident", "params": {"equipment_id": "НМ-205", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T18:53:45.904186+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T18:56:14.964049+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T18:58:09.076598+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T19:00:19.449418+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T19:04:15.253735+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T19:07:08.865381+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T19:07:35.087624+00:00", "action": "create_incident", "params": {"equipment_id": "НМ-205", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T19:07:59.457255+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T19:08:57.010461+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T19:10:45.031514+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T19:11:02.028309+00:00", "action": "get_equipment_status", "params": {"equipment_id": "PUMP-99"}, "ok": false}
+{"timestamp": "2026-12-13T19:11:28.720352+00:00", "action": "get_equipment_status", "params": {"equipment_id": "ЭЛОУ-АВТ-6"}, "ok": true}
+{"timestamp": "2026-12-13T19:13:06.458463+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T19:14:45.832809+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T19:16:08.314924+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КМ-101"}, "ok": true}
+{"timestamp": "2026-12-13T19:16:16.552833+00:00", "action": "create_incident", "params": {"equipment_id": "КМ-101", "priority": "medium", "role": "engineer"}, "ok": true}
+{"timestamp": "2026-12-13T19:16:36.541179+00:00", "action": "get_equipment_status", "params": {"equipment_id": "П-7"}, "ok": true}
+{"timestamp": "2026-12-13T19:17:33.358271+00:00", "action": "get_equipment_status", "params": {"equipment_id": "КТ-500.2"}, "ok": true}
+{"timestamp": "2026-12-13T19:19:12.152690+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
+{"timestamp": "2026-12-13T19:22:20.214864+00:00", "action": "get_equipment_status", "params": {"equipment_id": "XYZ-999"}, "ok": false}
+{"timestamp": "2026-12-13T19:22:35.663758+00:00", "action": "get_equipment_status", "params": {"equipment_id": "не указан"}, "ok": false}
+{"timestamp": "2026-12-13T19:22:52.462236+00:00", "action": "get_equipment_status", "params": {"equipment_id": "НМ-205"}, "ok": true}
