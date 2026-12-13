@@ -1,0 +1,26 @@
+{
+  "task": "У нас что-то шумит в цехе. Заведи заявку",
+  "stats": {
+    "steps": 2,
+    "tools": [
+      "get_equipment_status"
+    ],
+    "confirmations": 0,
+    "tokens": 845,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "$equipment_id"
+        },
+        "result": {
+          "ok": false,
+          "error": "Оборудование $equipment_id не найдено в учёте"
+        }
+      }
+    ],
+    "final_answer": "Не удалось найти оборудование с указанным кодом. Уточните, пожалуйста, какой именно агрегат или механизм шумит?"
+  }
+}
