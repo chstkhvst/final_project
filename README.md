@@ -20,3 +20,11 @@ docker compose up --build
 1) shift_report.md содержит сменный лист, в котором указана задача, ответ, и результат создания заявки
 2) ticket.jsom/ticket_refusal.json содержит информацию о заявке по результатам запроса
 3) trace.json содержит ход работы агента с указанием источников, шагов, потраченных токенов
+
+## Пример работы
+<img width="1280" height="690" alt="image" src="https://github.com/user-attachments/assets/e9b52df1-7fbb-4db4-8f95-d68c0fc92b16" />
+<img width="1280" height="703" alt="image" src="https://github.com/user-attachments/assets/1dcc4be7-39d3-49db-a636-6180d05a7617" />
+<img width="1280" height="682" alt="image" src="https://github.com/user-attachments/assets/7d0f276f-5893-4e31-848f-d83c7d1ac049" />
+<img width="1280" height="672" alt="image" src="https://github.com/user-attachments/assets/c02582c0-61c3-4e76-be06-1858eabe72fb" />
+<img width="1280" height="678" alt="image" src="https://github.com/user-attachments/assets/8115e37a-97fe-406f-bff2-fe0c266286d7" />
+
