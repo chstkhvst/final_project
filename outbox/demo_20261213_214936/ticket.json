@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "incident": {
+    "id": "6ddafec2",
+    "equipment_id": "НМ-205",
+    "description": "шумы насоса НМ-205, требуется обслуживание",
+    "priority": "medium",
+    "status": "open",
+    "created_at": "2026-12-13T18:49:34.440923+00:00"
+  }
+}

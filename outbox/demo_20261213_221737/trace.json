@@ -1,0 +1,46 @@
+{
+  "task": "Проверь котёл КТ-500.2. Он в работе? Если да — найди в регламенте сроки планового обслуживания.",
+  "stats": {
+    "steps": 3,
+    "tools": [
+      "get_equipment_status",
+      "search_docs"
+    ],
+    "confirmations": 0,
+    "tokens": 401,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "КТ-500.2"
+        },
+        "result": {
+          "ok": true,
+          "equipment_id": "КТ-500.2",
+          "name": "Котёл технологический, второй контур",
+          "status": "в работе",
+          "location": "второй контур",
+          "last_service_date": "2023-09-01",
+          "note": ""
+        }
+      },
+      {
+        "step": 2,
+        "tool": "search_docs",
+        "args": {
+          "question": "сроки планового обслуживания котла КТ-500.2 регламента"
+        },
+        "result": {
+          "answer": "В базе нет данных по этому вопросу.",
+          "sources": [
+            "REGL-GEN-01",
+            "REGL-GEN-01",
+            "REGL-GEN-01"
+          ]
+        }
+      }
+    ]
+  }
+}

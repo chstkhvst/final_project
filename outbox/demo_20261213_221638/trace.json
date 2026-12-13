@@ -1,0 +1,42 @@
+{
+  "task": "По прессу П-7: какой у него статус? И посмотри, что написано в паспорте про рабочее давление. Если статус не «в работе», заявку не создавай",
+  "stats": {
+    "steps": 3,
+    "tools": [
+      "get_equipment_status",
+      "search_docs"
+    ],
+    "confirmations": 0,
+    "tokens": 769,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "П-7"
+        },
+        "result": {
+          "ok": true,
+          "equipment_id": "П-7",
+          "name": "Пресс гидравлический, участок сборки",
+          "status": "на ТО",
+          "location": "участок сборки",
+          "last_service_date": "2024-11-02",
+          "note": "Плановое ТО до конца недели."
+        }
+      },
+      {
+        "step": 2,
+        "tool": "search_docs",
+        "args": {
+          "question": "пресс П-7 рабочее давление паспорт"
+        },
+        "result": {
+          "answer": "В базе нет данных по этому вопросу.",
+          "sources": []
+        }
+      }
+    ]
+  }
+}

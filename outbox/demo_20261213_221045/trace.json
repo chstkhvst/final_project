@@ -1,0 +1,25 @@
+{
+  "task": "Насос в компрессорной шумит, заведи заявку и сменный лист.",
+  "stats": {
+    "steps": 2,
+    "tools": [
+      "get_equipment_status"
+    ],
+    "confirmations": 0,
+    "tokens": 1385,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "не указан"
+        },
+        "result": {
+          "ok": false,
+          "error": "Оборудование не указан не найдено в учёте"
+        }
+      }
+    ]
+  }
+}

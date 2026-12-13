@@ -1,0 +1,25 @@
+{
+  "task": "Проверь насос XYZ-999, он странно гудит.",
+  "stats": {
+    "steps": 2,
+    "tools": [
+      "get_equipment_status"
+    ],
+    "confirmations": 0,
+    "tokens": 165,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "XYZ-999"
+        },
+        "result": {
+          "ok": false,
+          "error": "Оборудование XYZ-999 не найдено в учёте"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "task": "Разберись по PUMP-99 и оформи заявку.",
+  "stats": {
+    "steps": 2,
+    "tools": [
+      "get_equipment_status"
+    ],
+    "confirmations": 0,
+    "tokens": 831,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "PUMP-99"
+        },
+        "result": {
+          "ok": false,
+          "error": "Оборудование PUMP-99 не найдено в учёте"
+        }
+      }
+    ]
+  }
+}

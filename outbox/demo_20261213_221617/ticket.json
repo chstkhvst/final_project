@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "incident": {
+    "id": "e2e0a76d",
+    "equipment_id": "КМ-101",
+    "description": "жалобы на вибрацию на конвейере КМ-101",
+    "priority": "medium",
+    "status": "open",
+    "created_at": "2026-12-13T19:16:16.550428+00:00"
+  }
+}

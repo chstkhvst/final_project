@@ -1,0 +1,67 @@
+{
+  "task": "Проверь конвейер КМ-101. Есть жалобы на вибрацию. Узнай статус, посмотри, что говорят документы про неисправности, и если надо — заведи заявку",
+  "stats": {
+    "steps": 4,
+    "tools": [
+      "get_equipment_status",
+      "search_docs",
+      "create_incident"
+    ],
+    "confirmations": 1,
+    "tokens": 1439,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "КМ-101"
+        },
+        "result": {
+          "ok": true,
+          "equipment_id": "КМ-101",
+          "name": "Конвейер магистральный, цех розлива",
+          "status": "в работе",
+          "location": "цех розлива",
+          "last_service_date": "2022-10-01",
+          "note": ""
+        }
+      },
+      {
+        "step": 2,
+        "tool": "search_docs",
+        "args": {
+          "question": "вибрация конвейера КМ-101 ПромТех"
+        },
+        "result": {
+          "answer": "В базе нет данных по этому вопросу.",
+          "sources": [
+            "CARD-КМ-101",
+            "INC-2026-001",
+            "CARD-НМ-205"
+          ]
+        }
+      },
+      {
+        "step": 3,
+        "tool": "create_incident",
+        "args": {
+          "description": "жалобы на вибрацию на конвейере КМ-101",
+          "equipment_id": "КМ-101",
+          "priority": "medium"
+        },
+        "result": {
+          "ok": true,
+          "incident": {
+            "id": "e2e0a76d",
+            "equipment_id": "КМ-101",
+            "description": "жалобы на вибрацию на конвейере КМ-101",
+            "priority": "medium",
+            "status": "open",
+            "created_at": "2026-12-13T19:16:16.550428+00:00"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "task": "У нас что-то шумит в цехе. Заведи заявку.",
+  "stats": {
+    "steps": 2,
+    "tools": [
+      "get_equipment_status"
+    ],
+    "confirmations": 0,
+    "tokens": 942,
+    "stop": "ответ",
+    "trace": [
+      {
+        "step": 1,
+        "tool": "get_equipment_status",
+        "args": {
+          "equipment_id": "не указан"
+        },
+        "result": {
+          "ok": false,
+          "error": "Оборудование не указан не найдено в учёте"
+        }
+      }
+    ]
+  }
+}
